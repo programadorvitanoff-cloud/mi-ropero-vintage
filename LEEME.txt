@@ -1,0 +1,19 @@
+MI ROPERO VINTAGE
+=================
+
+Uso rápido
+  Abre index.html con doble clic (Chrome, Edge, Firefox o Safari).
+  Con internet funciona de inmediato: carga three.js desde cdnjs.
+
+Para usarlo SIN internet (una sola vez, con conexión)
+  Windows: doble clic en descargar-three.bat
+  Mac/Linux: en una terminal, ejecuta  sh descargar-three.sh
+  Eso guarda three.min.js dentro de la carpeta lib/. Después ya no necesita conexión
+  (las tipografías Shrikhand y DM Sans caen a Georgia y a la fuente del sistema).
+
+Manual: descarga
+  https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js
+  y guárdalo como lib/three.min.js
+
+Tus prendas
+  Se guardan en el navegador (localStorage). Si borras los datos del sitio, vuelven las de ejemplo.

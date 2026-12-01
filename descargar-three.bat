@@ -1,0 +1,6 @@
+@echo off
+cd /d "%~dp0"
+if not exist lib mkdir lib
+curl -L -o lib\three.min.js https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js
+echo Listo. Ya puedes abrir index.html sin internet.
+pause
